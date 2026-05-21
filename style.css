@@ -1,0 +1,41 @@
+.div{
+    background-color: rgb(65, 61, 61);
+    width:100%;
+    height: 1000px;
+    
+}
+.div1{
+    width: 700px;
+    height: 700px;
+    background-color: white;
+    margin: auto;
+    padding-top: 20px;
+}
+.div2{
+    display: flex;
+    justify-content: space-around;
+}
+.div3{
+    margin-top: 100px;
+    text-align: center; 
+}
+.div4{
+display: flex;
+gap: 30px;
+}
+.col{
+    background-color: red;
+    width: 400px;
+    height: 200px;
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: center;
+    padding-top: 100px;
+    color: white;
+
+}
+.div5{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 80px;
+}
